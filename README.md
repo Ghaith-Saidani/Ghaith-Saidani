@@ -1,47 +1,43 @@
-# Ghaith Saidani 👋
-### Computer Science Engineering Student | Data Science Specialist
+# Bonjour, je suis Ghaith 👋
+
+**Data Scientist & AI Engineer** · Ingénieur Bac+5 (ESPRIT · M2 3iL) · Île-de-France, mobile partout en France
+
+🟢 **Disponible immédiatement pour un CDI** : Data Science, Data Engineering, AI/ML Engineering
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-ghaith--saidani.github.io-5eead4?style=flat-square)](https://ghaith-saidani.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ghaith--saidani-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/ghaith-saidani)
+[![Email](https://img.shields.io/badge/Email-ghaithx@hotmail.fr-EA4335?style=flat-square&logo=maildotru&logoColor=white)](mailto:ghaithx@hotmail.fr)
+
+Je conçois des outils data de bout en bout : machine learning et détection d'anomalies, LLM, RAG et agents IA, pipelines de données en Python/SQL, et restitution claire (Power BI, Grafana, Streamlit).
 
 ---
 
-## 🔗 Connect
-* **GitHub:** [https://github.com/Ghaith-Saidani](https://github.com/Ghaith-Saidani)
-* **LinkedIn:** [https://www.linkedin.com/in/ghaith-saidani](https://www.linkedin.com/in/ghaith-saidani)
-* **Email:** ghaithx@hotmail.fr
-* **portfolio:** [https://ghaith-saidani.github.io/](https://ghaith-saidani.github.io/)
-* **Location:** Limoges, France
+## 🚀 Projets phares
 
----
+| Projet | Description | Stack |
+|---|---|---|
+| **[Vision — agents IA locaux](https://github.com/Ghaith-Saidani/local-agents)** | Assistant multi-agents local-first (Ollama) : mémoire persistante, recherche web avec sources, agent codeur, fine-tuning LoRA, sandbox Docker, 137 tests | Python · Ollama · FastAPI · React · Docker |
+| **[KBR — plateforme data](https://github.com/Ghaith-Saidani/KBR)** · [démo](https://kbr-five.vercel.app) | Plateforme full stack avec pipelines de données, détection d'anomalies (Isolation Forest), monitoring Grafana, 310 tests | FastAPI · PostgreSQL · React · Scikit-learn |
+| **[Churn — pipeline MLOps](https://github.com/Ghaith-Saidani/MLflow)** | Prédiction du départ client (ROC-AUC 0,89), MLflow, API conteneurisée, Streamlit | MLflow · Docker · FastAPI |
+| **[Due diligence crypto](https://github.com/eya-sheikhrouhou/Due_Diligence)** | Évaluation des risques par scraping, NLP et RAG | LangChain · RAG · Neo4j |
 
-## 🚀 Summary
-Pursuing a dual degree in Digital and Data Solutions Management (MS2D). Passionate about **AI** and **data analysis**, seeking a final-year internship to apply skills in **machine learning**, **data processing**, and **software development**.
+## 💼 Expérience
 
----
+- **KBR** — Stagiaire de fin d'études Data, IA et full stack *(juin – déc. 2026)*
+- **Starz Electronics** — Développeur Data / Infrastructure, freelance *(janv. – août 2026)*
+- **Capgemini Engineering** — Stagiaire Data / ML Engineer & Computer Vision *(juin – août 2025)*
+- **STMicroelectronics** — Stagiaire développement logiciel *(juil. – août 2024)*
 
-## 🛠️ Key Skills
-| Category | Skills |
-| :--- | :--- |
-| **Languages** | Python, C/C++, Java, R, SQL, QML/Qt, JavaScript |
-| **ML/AI** | Pandas, NumPy, Scikit-learn, Keras, PyTorch, Hugging Face, librosa |
-| **DevOps/Tools** | Docker, MLflow, Fast API, Elasticsearch, Kibana, Git, GitHub Actions, Linux, MySQL |
-| **CV Tools** | Tesseract, OpenCV, Streamlit |
+## 🛠️ Compétences
 
----
+**Données :** Python (Pandas, NumPy), SQL, R, PostgreSQL, BigQuery, Airflow, dbt, Spark  
+**ML & IA :** Scikit-learn, PyTorch, XGBoost, NLP, LLM, RAG, LangChain, LangGraph, Ollama  
+**MLOps :** MLflow, Docker, FastAPI, GitLab CI, pytest, AWS  
+**Visualisation :** Power BI (DAX, Power Query), Grafana, Streamlit
 
-## 💡 Projects
-* **Due Diligence Platform for Crypto Funds (2025):** Developed a platform using ML and NLP for risk assessment and real-time analysis, including biometric authentication (MTCNN).
-* **Speech Emotion Recognition (2025):** Implemented generative models (VAE, Diffusion) and ResNet classifiers (PyTorch) for emotion classification. 
-* **MLOps Project with MLflow:** Automated CI/CD pipelines, deployed models as REST APIs (FastAPI), and tracked experiments with MLflow + Kibana. 
+## 🎓 Formation
 
----
+- **3iL Ingénieurs** — M2 Manager de solutions digitales et data (RNCP 7), 2025 – 2026
+- **ESPRIT** — Ingénieur informatique, spécialisation Data Science (CTI / EUR-ACE), 2021 – 2026
 
-## 💼 Experience Highlights
-* **Data Science Intern @ Capgemini Engineering (June 2025 – Aug. 2025):** Developed an information extraction system from scanned fingerprint sheets using AI, NLP (LayoutLM, LLM Qwen), OCR (Tesseract), and OpenCV.
-* **Software Development Intern @ STMicroelectronics (July 2024 – Aug. 2024):** Developed a Proof of Concept (POC) for STM32CubeProgrammer, migrating from Java/JavaFX to QML/C++/Qt.
-
----
-
-## 📚 Education
-* **3iL Ingénieurs School of Computer Engineering:** M2 Dual Degree: Digital and Data Solutions Management (MS2D).
-* **ESPRIT - Higher School of Engineering and Technology:** Engineering Degree in Computer Science, Specialization in Data Science.
-
----
+🗣️ Français C1 · Anglais C1
